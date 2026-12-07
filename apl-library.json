@@ -1,0 +1,20 @@
+{
+  "name": "sdmx1",
+  "package": "sdmx1",
+  "version": "1.0.0",
+  "title": "مكتبة sdmx1 — مكتبة sdmx للغة APL للغة APL",
+  "description": "مكتبة sdmx للغة APL. كلمات عربية للغة APL تلف حزمة sdmx.",
+  "entry": "sdmx1_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sdmx1"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sdmx1"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sdmx1"
+}
